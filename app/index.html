@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — Household Budget</title>
+<meta name="description" content="Hearth Ledger is a warm, simple household budget book: track spending, plan category budgets, grow savings goals, and keep bills on time.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f5d3a'/%3E%3Cpath d='M9 23V9h3v5h8V9h3v14h-3v-6h-8v6z' fill='%23faf6ee'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#app">Skip to the budget</a>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="7" fill="#2f5d3a"/><path d="M9 23V9h3v5h8V9h3v14h-3v-6h-8v6z" fill="#faf6ee"/></svg>
+      </span>
+      <div>
+        <p class="brand-name">Hearth Ledger</p>
+        <p class="brand-sub">Household budget book</p>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-route="dashboard"><span class="nav-ic">⌂</span> Dashboard</a>
+      <a href="#/transactions" data-route="transactions"><span class="nav-ic">≣</span> Transactions</a>
+      <a href="#/budgets" data-route="budgets"><span class="nav-ic">◔</span> Budgets</a>
+      <a href="#/goals" data-route="goals"><span class="nav-ic">◎</span> Savings goals</a>
+      <a href="#/bills" data-route="bills"><span class="nav-ic">▦</span> Bills &amp; subscriptions</a>
+      <a href="#/calculator" data-route="calculator"><span class="nav-ic">ƒx</span> Calculators</a>
+    </nav>
+    <div class="side-card">
+      <p class="side-card-title">This month at a glance</p>
+      <p class="side-card-big" id="side-left">—</p>
+      <p class="side-card-note" id="side-note">left to spend in November</p>
+      <div class="meter"><div class="meter-fill" id="side-meter"></div></div>
+      <p class="side-card-note" id="side-spent">—</p>
+    </div>
+    <p class="side-foot">Your data stays in this browser.<br>Demo household: Maya &amp; Daniel Hartley.</p>
+  </aside>
+  <main class="main" id="app" tabindex="-1"></main>
+</div>
+<nav class="tabbar" aria-label="Main">
+  <a href="#/" data-route="dashboard">⌂<span>Home</span></a>
+  <a href="#/transactions" data-route="transactions">≣<span>Ledger</span></a>
+  <a href="#/budgets" data-route="budgets">◔<span>Budgets</span></a>
+  <a href="#/goals" data-route="goals">◎<span>Goals</span></a>
+  <a href="#/bills" data-route="bills">▦<span>Bills</span></a>
+  <a href="#/calculator" data-route="calculator">ƒx<span>Tools</span></a>
+</nav>
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
